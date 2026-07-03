@@ -76,7 +76,3 @@ Alternatively, you can copy the queries and run them inside the query tool of **
 
 ---
 
-## 🧑‍💻 Author
-- **GitHub**: [@Mashook07](https://github.com/Mashook07)
-
-Happy Querying! 🐘
