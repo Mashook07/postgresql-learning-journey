@@ -6,7 +6,7 @@ Each stage is accompanied by a dedicated SQL script containing clean, well-comme
 
 ---
 
-## 📚 Course Curriculum (5 Learning Phases)
+## 📚 Course Curriculum (6 Learning Phases)
 
 ### 📁 [Stage 1: Basic Table Creation (DDL)](./01_table_creation.sql)
 - **Concepts**: Creating tables, defining column names, and assigning basic data types.
@@ -32,6 +32,10 @@ Each stage is accompanied by a dedicated SQL script containing clean, well-comme
 ### 📁 [Stage 5: Data Aggregation & Grouping (DQL)](./05_aggregation_and_grouping.sql)
 - **Concepts**: Collapsing datasets and extracting summary insights.
 - **Learn about**: Using the `GROUP BY` statement alongside SQL aggregate functions like `COUNT()`, `AVG()`, `SUM()`, `ROUND()`, and sorting with `ORDER BY`.
+
+### 📁 [Stage 6: Practice Exercises & Solved Queries](./06_practice_queries.sql)
+- **Concepts**: Synthesizing database constraints, data retrieval clauses, ordering, grouping, and subqueries.
+- **Learn about**: Applying SQL statements in practical tests (Basic clauses and advanced aggregate/conditional questions).
 
 ---
 
@@ -65,6 +69,7 @@ You can copy and paste the contents of each file into your database query termin
 \i 'path/to/03_data_modification.sql'
 \i 'path/to/04_constraints_and_validation.sql'
 \i 'path/to/05_aggregation_and_grouping.sql'
+\i 'path/to/06_practice_queries.sql'
 ```
 
 Alternatively, you can copy the queries and run them inside the query tool of **pgAdmin**.
